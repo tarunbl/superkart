@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Serialized model artifacts
+*.joblib
+backend_files/rf_tuned_model.joblib
+
+# Deployment scratch folders (written by %%writefile cells at runtime)
+backend_files/
+frontend_files/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
